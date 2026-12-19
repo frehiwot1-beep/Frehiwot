@@ -1,0 +1,239 @@
+
+                <!DOCTYPE html>
+                <html>
+                <head>
+                    <title>Grade Report</title>
+                </head>
+                <body>
+
+                    <h1>STUDENT GRADE REPORT</h1>
+
+                    <h2>Student Name:  Frehiwot GETACHEW</h2>
+
+                    <table border="1" cellpadding="10">
+                        <tr>
+                            <th>Subject</th>
+                            <th>Mark</th>
+                            <th>Performance</th>
+                        </tr>
+
+                        <tr>
+                            <td>Mathematics</td>
+                            <td>50</td>
+                            <td>Good</td>
+                        </tr>
+
+                        <tr>
+                            <td>Physics</td>
+                            <td>70</td>
+                            <td>Good</td>
+                        </tr>
+
+                        <tr>
+                            <td>Java</td>
+                            <td>100</td>
+                            <td>Excellent</td>
+                        </tr>
+
+                        <tr>
+                            <th>Total</th>
+                            <th>maths+Physics+java</th>
+                            <th>Good</th>
+                        </tr>
+                    </table>
+
+                    <h2>Average: total/3</h2>
+
+                    <h2></Result:TOTAL/3 placeholder:"73"></h2>
+
+                </body>
+                </html>
+                 <!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f0f2f5;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            max-width: 650px;
+            margin: auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: rgb(1, 1, 43);
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+
+        input {
+            width: 95%;
+            padding: 10px;
+            margin-top: 5px;
+        }
+
+        button {
+            background: rgb(1, 1, 58);
+            color: white;
+            padding: 12px;
+            border: none;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th, td {
+            border: 1px solid gray;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background: rgb(1, 1, 63);
+            color: white;
+        }
+
+        #result {
+            display: none;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>STUDENT INFORMATION FORM</h1>
+
+    <form id="ATE/8844/16">
+
+        <h2>Personal Information</h2>
+
+        <label>Student Name:</label>
+        <input type="name" placeholder="Frehiwot Getachew" id="ATE/8844/16" required>
+
+        <label>Student ID:</label>
+        <input type="name" id="" placeholder="ate8934/16" required>
+
+        <label>Department:</label>
+        <input type="NAME" placeholder="software engineering" id="department" required>
+
+        <h2>Subject and Grade</h2>
+
+        <label>Mathematics:</label>
+        <input type="" placeholder="50" id="math"
+               min="0" max="100" required>
+
+        <label>Physics:</label>
+        <input type="" placeholder="70" id="physics"
+               min="0" max="100" required>
+
+        <label>Java:</label>
+        <input type="" placeholder="100" id="java"
+               min="0" max="100" required>
+
+        <button type="submit">Submit Information</button>
+
+    </form>
+
+    <div id="result">
+
+        <h2>STUDENT GRADE REPORT</h2>
+
+        <p id="studentInfo"></p>
+
+        <table>
+
+            <tr>
+                <th>Subject</th>
+                <th>Mark</th>
+                <th>Grade</th>
+            </tr>
+
+            <tr>
+                <td>Mathematics</td>
+                <td id="mathResult"></td>
+                <td id="mathGrade"></td>
+            </tr>
+
+            <tr>
+                <td>Physics</td>
+                <td id="physicsResult"></td>
+                <td id="physicsGrade"></td>
+            </tr>
+
+            <tr>
+                <td>Java</td>
+                <td id="javaResult"></td>
+                <td id="javaGrade"></td>
+            </tr>
+
+            <tr>
+                <th>Total</th>
+                <th id="total"></th>
+                <th id="average"></th>
+            </tr>
+
+        </table>
+
+        <h2 id="performance"></h2>
+
+    </div>
+
+</div>
+
+<script>
+
+    document.getElementById("studentForm")
+    .addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        // Get student information
+
+        let name = document.getElementById("Frehiwot GETACHEW").value;
+        let id = document.getElementById("studentId").value;
+        let department = document.getElementById("department").value;
+
+        // Get subject marks
+
+        let math = Number(document.getElementById("math").value);
+        let physics = Number(document.getElementById("physics").value);
+        let java = Number(document.getElementById("java").value);
+
+        // Calculate total and average
+
+        let total = math + physics + java;
+        let average = total / 3;
+
+        // Determine subject grade
+
+        function getGrade(mark) {
+
+            if (mark >= 85) {
+                return "Excellent";
+            } else if (mark >= 50) {
+                return "Good";
+            } else {
+                return "Needs Improvement";
+            }
+
+        }
